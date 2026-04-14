@@ -1,0 +1,16 @@
+{
+  "short_name": "Connect48",
+  "name": "48그룹 팬들을 위한 이벤트 후기 기록 ",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fdf2f8",
+  "background_color": "#ffffff"
+}
